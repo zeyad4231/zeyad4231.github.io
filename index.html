@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziad Rashwan | Robotics &amp; AI</title>
+<meta name="description" content="Ziad Rashwan: robotics and AI engineer building assistive robots, robot perception and autonomous navigation. Seeking a funded MASc/PhD for Fall 2027.">
+<meta property="og:title" content="Ziad Rashwan | Robotics & AI">
+<meta property="og:description" content="Assistive robotics, robot perception and autonomous navigation. 1st of 22, AYAIR 2026 winner.">
+<meta property="og:image" content="img/amad_hero.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232f5d8a'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>ZR</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f8fa;--bg2:#eef1f5;--panel:#ffffff;--line:#e2e6ec;
+  --ink:#1c2430;--muted:#5a6575;--dim:#8a94a3;
+  --accent:#2f5d8a;--accent2:#3f7f86;--soft:#e9eff6;--soft2:#e8f2f1;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+nav.scrolled{background:rgba(247,248,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink)}
+.logo i{width:32px;height:32px;border-radius:8px;background:var(--accent);display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff}
+.menu{display:flex;gap:4px}
+.menu a{color:var(--muted);font-size:14px;font-weight:600;padding:8px 12px;border-radius:8px;transition:.2s}
+.menu a:hover{color:var(--ink);background:var(--bg2)}
+.hero{position:relative;padding:150px 0 110px;background:linear-gradient(180deg,#eef2f7 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .8fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--accent);background:var(--soft);border:1px solid #d3deea;padding:6px 13px;border-radius:999px}
+.pill b{width:7px;height:7px;border-radius:50%;background:#3f8f6b}
+h1{font-size:56px;line-height:1.08;margin:18px 0 12px;font-weight:800;letter-spacing:-1.2px;color:var(--ink)}
+h1 span,h2 span{color:var(--accent)}
+.role{font-family:"JetBrains Mono",monospace;color:var(--accent2);font-size:14px;margin-bottom:14px}
+.lead{font-size:18px;color:var(--muted);max-width:600px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 19px;border-radius:10px;font-weight:600;font-size:15px;color:var(--ink);border:1px solid var(--line);background:#fff;transition:.2s}
+.btn:hover{border-color:#b9c4d2;box-shadow:0 4px 14px -6px rgba(28,36,48,.25)}
+.btn.main{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.main:hover{background:#264d73}
+.btn svg{width:18px;height:18px}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--muted);transition:.2s}
+.socials a:hover{color:var(--accent);border-color:#b9c4d2}
+.socials svg{width:19px;height:19px}
+.portrait{position:relative;justify-self:center;width:300px;height:300px}
+.portrait .ring{position:absolute;inset:-8px;border-radius:50%;border:1px solid #cfd8e3}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 20px 40px -20px rgba(28,36,48,.35)}
+.badge{position:absolute;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;box-shadow:0 10px 24px -14px rgba(28,36,48,.35);color:var(--ink)}
+.badge em{font-style:normal;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--accent);background:var(--soft)}
+.badge small{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
+.badge.t{top:6px;right:-40px}.badge.b{bottom:18px;left:-52px}
+section{position:relative;padding:88px 0}
+section.alt{background:var(--bg2)}
+.kicker{font-size:12.5px;font-weight:700;color:var(--accent2);letter-spacing:1.4px;text-transform:uppercase}
+h2{font-size:36px;line-height:1.2;margin:8px 0 12px;font-weight:800;letter-spacing:-.6px}
+.sub{color:var(--muted);max-width:680px;margin:0 0 36px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-44px;position:relative;z-index:2}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 10px 30px -22px rgba(28,36,48,.4)}
+.stat:before{display:none}
+.stat .n{font-size:28px;font-weight:800;line-height:1.1;color:var(--accent)}
+.stat .l{color:var(--muted);font-size:14px;margin-top:4px}
+.stat .ic{display:none}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.about p{color:#3b4552;font-size:17px}
+.photo-card{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 40px -26px rgba(28,36,48,.45)}
+.photo-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.photo-card figcaption{position:absolute;inset:auto 0 0 0;padding:16px 18px;background:linear-gradient(transparent,rgba(20,28,40,.85));font-size:13.5px;color:#f1f4f8}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.interests span{padding:6px 13px;border-radius:999px;font-size:13.5px;font-weight:600;background:#fff;border:1px solid var(--line);color:#3b4552}
+.feature{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:24px;box-shadow:0 16px 40px -30px rgba(28,36,48,.45)}
+.feature .top{display:grid;grid-template-columns:1fr 1fr}
+.feature .media{position:relative;min-height:420px;background:#f1f3f6}
+.feature .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feature .media .lbl{position:absolute;left:16px;top:16px;background:rgba(255,255,255,.92);color:var(--accent);font-weight:700;font-size:11.5px;padding:5px 11px;border-radius:999px;letter-spacing:.6px;border:1px solid var(--line)}
+.feature .body{padding:34px}
+.feature h3{font-size:25px;margin:0 0 4px;line-height:1.25}
+.meta{color:var(--dim);font-size:14px;margin-bottom:14px}
+.feature p{color:#3b4552}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.kv div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kv b{display:block;font-size:19px;color:var(--accent)}
+.kv span{font-size:12.5px;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.strip figure{margin:0;position:relative;background:#f1f3f6}
+.strip img{width:100%;height:190px;object-fit:cover}
+.strip figcaption{position:absolute;inset:auto 0 0 0;padding:9px 12px;font-size:12px;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(20,28,40,.8))}
+.points{list-style:none;padding:0;margin:14px 0}
+.points li{padding-left:20px;position:relative;margin:8px 0;color:#3b4552;font-size:15px}
+.points li:before{content:"";position:absolute;left:2px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag,.tag.c,.tag.g,.tag.p,.tag.a{font-size:12px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--bg2);color:#46505d}
+.link{display:inline-flex;align-items:center;gap:6px;font-weight:700;margin-top:16px;transition:.2s}
+.link:hover{gap:10px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{font:inherit;font-size:14px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);padding:7px 15px;border-radius:999px;cursor:pointer;transition:.2s}
+.filters button:hover{border-color:#b9c4d2;color:var(--ink)}
+.filters button.on{color:#fff;background:var(--accent);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.25s;color:var(--ink)}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 18px 36px -24px rgba(28,36,48,.5)}
+.pcard .img{height:170px;background:#fff;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.pcard .img img{width:100%;height:100%;object-fit:cover}
+.pcard .img.emoji{display:grid;place-items:center;background:var(--soft)!important}
+.pcard .img.emoji svg{width:54px;height:54px;color:var(--accent);opacity:.75}
+.pcard .cat{position:absolute;left:12px;top:12px;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;color:var(--accent)!important;background:rgba(255,255,255,.95)!important;border:1px solid var(--line)}
+.pcard .pb{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.pcard h4{margin:0 0 6px;font-size:17px}
+.pcard p{color:var(--muted);font-size:14.5px;margin:0 0 4px;flex:1}
+.metric{font-size:13px;font-weight:600;color:var(--accent2);margin-bottom:8px}
+.hide{display:none!important}
+.tl{position:relative;margin-left:8px}
+.tl:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:#d3dae4}
+.ti{position:relative;padding:0 0 28px 30px}
+.ti:before{content:"";position:absolute;left:-6px;top:7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.ti .when{font-size:13px;font-weight:600;color:var(--accent2)}
+.ti h4{margin:2px 0;font-size:17.5px}
+.ti .org{color:var(--muted);font-size:14.5px}
+.ti p{margin:6px 0 0;color:#3b4552;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.aw{border-radius:14px;padding:24px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent)}
+.aw:after{display:none}
+.aw .e{font-size:12px;font-weight:700;letter-spacing:1px;color:var(--accent2);text-transform:uppercase}
+.aw h4{margin:8px 0 6px;font-size:17.5px;line-height:1.35}
+.aw p{margin:0;color:var(--muted);font-size:14.5px}
+.pub{margin-top:4px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start}
+.pub .e{display:none}
+.pub p{margin:0;color:#3b4552}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.sk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.sk .h{margin-bottom:12px}
+.sk .h i{display:none}
+.sk h4{margin:0;font-size:16px;color:var(--accent)}
+.sk ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.sk li{font-size:12.5px;font-weight:600;padding:4px 9px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:#46505d}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc{display:flex;gap:16px;align-items:center;padding:20px;border-radius:14px;background:#fff;border:1px solid var(--line);color:var(--ink);transition:.2s}
+.doc:hover{border-color:#b9c4d2;box-shadow:0 12px 28px -20px rgba(28,36,48,.45)}
+.doc .ic{width:48px;height:56px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:12.5px;color:var(--accent);background:var(--soft)!important;flex:none}
+.doc b{display:block;font-size:16px}
+.doc small{color:var(--muted)}
+.doc .dl{margin-left:auto;color:var(--dim);font-size:20px}
+.contact{text-align:center;background:var(--bg2);border-top:1px solid var(--line)}
+.contact h2{font-size:38px}
+.contact .cta{justify-content:center;margin-top:26px}
+footer{text-align:center;color:var(--dim);font-size:13.5px;padding:26px 0 34px;background:var(--bg2)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
+@media (max-width:960px){
+  .hero .wrap,.about,.feature .top,.two{grid-template-columns:1fr}
+  .portrait{width:240px;height:240px;margin-top:20px}
+  .badge.t{right:-16px}.badge.b{left:-16px}
+  h1{font-size:42px}
+  .stats,.skills{grid-template-columns:1fr 1fr}
+  .grid,.awards,.docs{grid-template-columns:1fr 1fr}
+  .strip{grid-template-columns:1fr 1fr}
+  .menu{display:none}
+  .feature .media{min-height:300px}
+}
+@media (max-width:600px){.grid,.awards,.docs,.stats,.skills,.kv{grid-template-columns:1fr}h2{font-size:30px}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>ZR</i>Ziad Rashwan</a>
+  <div class="menu"><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#documents">Documents</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+    <div class="wrap">
+    <div>
+      <span class="pill"><b></b>Seeking a funded MASc / PhD · Fall 2027</span>
+      <h1>Hi, I'm <span>Ziad Rashwan</span></h1>
+      <div class="role">Robotics · Computer vision · Autonomous navigation</div>
+      <p class="lead">I build robots that help people. My graduation project, <b>AMAD</b>, turns any manual wheelchair into a semi-autonomous one that opens doors for its user, and it won 1st place at AYAIR 2026.</p>
+      <div class="cta">
+        <a class="btn main" href="files/Ziad_Rashwan_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>Download CV</a>
+        <a class="btn" href="#research"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>See my research</a>
+      </div>
+      <div class="socials">
+        <a href="mailto:zeyadhelmi5@gmail.com" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+        <a href="https://github.com/zeyad4231" target="_blank" rel="noopener" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/in/zeyad-rashwan-067022293" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="ring"></div>
+      <img src="files/portrait.jpg" alt="Ziad Rashwan">
+      <div class="badge t"><em>1st</em><span>1st place<small>AYAIR 2026</small></span></div>
+      <div class="badge b"><em>GPA</em><span>1st of 22<small>GPA 3.89 / 4.0</small></span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat" style="--c:linear-gradient(90deg,#7c6cff,#a78bfa)"><div class="n">92.3%</div><div class="l">mAP50 door detection on a Raspberry Pi</div></div>
+    <div class="stat" style="--c:linear-gradient(90deg,#22d3ee,#38bdf8)"><div class="n">9.2 ms</div><div class="l">per frame, real-time on the robot</div></div>
+    <div class="stat" style="--c:linear-gradient(90deg,#34d399,#a3e635)"><div class="n">5,728</div><div class="l">images in the dataset I built</div></div>
+    <div class="stat" style="--c:linear-gradient(90deg,#f472b6,#fb923c)"><div class="n">IELTS 8.5</div><div class="l">Academic, overall (CEFR C2)</div></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <div class="kicker">about me</div>
+      <h2>Robots that give people <span>independence</span></h2>
+      <p>I graduated <b>first of 22</b> in Electronics and Communications Engineering from the Arab Academy for Science, Technology and Maritime Transport (AASTMT), with a dual degree from the University of Lancashire, UK.</p>
+      <p>Both of my grandmothers use wheelchairs every day and need a family member with them to get around. That is why I built AMAD, and why I want to research assistive and mobile robots that understand the people they help and adapt to them, combining perception, navigation and learning from human feedback.</p>
+      <div class="interests">
+        <span>Assistive robotics</span><span>Mobile robot navigation</span><span>Robot perception</span><span>Human–robot interaction</span><span>Edge AI for robots</span><span>Shared autonomy</span><span>Learning from human feedback</span>
+      </div>
+    </div>
+    <figure class="photo-card reveal">
+      <img src="files/forum.jpg" alt="Ziad Rashwan holding the AYAIR 2026 award at the Alamein Africa Forum">
+      <figcaption>Receiving the AYAIR 2026 award at the Alamein Africa Forum, held alongside the 2026 African Union Mid-Year Summit.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt" id="research">
+  <div class="wrap">
+    <div class="kicker">research</div>
+    <h2>Research <span>projects</span></h2>
+    <p class="sub">A funded assistive robot built end to end, and a from-scratch reproduction of a recent robot-learning paper.</p>
+
+    <article class="feature reveal">
+      <div class="top">
+        <div class="media"><img src="img/amad_hero.jpg" alt="AMAD robot with its arm extended" loading="lazy"><span class="lbl">FLAGSHIP · 2025–2026</span></div>
+        <div class="body">
+          <h3>AMAD: Autonomous Mobility Assistive Device</h3>
+          <div class="meta">Software, AI &amp; app lead · team of 4 · funded by ITIDA (GP2026.R21.198)</div>
+          <p>A clip-on robotic module that turns any standard manual wheelchair into a powered, semi-autonomous one, with no changes to the chair. When detached, it drives to a door, opens it with its arm and re-docks, all on a single command from the user's phone.</p>
+          <ul class="points">
+            <li><b>Navigation:</b> ROS2 Humble on a Raspberry Pi 4 with RPLidar, SLAM Toolbox and Nav2</li>
+            <li><b>Perception:</b> YOLOv8s door and handle detector, benchmarked against YOLO11/12/26</li>
+            <li><b>Control:</b> custom UART protocol for 4 BLDC hub motors; 4-DOF arm and docking clamp</li>
+            <li><b>Safety:</b> WebSocket server with a 500 ms dead-man switch and a Flutter control app</li>
+          </ul>
+          <div class="kv"><div><b>1st place</b><span>AYAIR 2026, Presidential Award</span></div><div><b>Accepted</b><span>ICCTA 2026 paper</span></div></div>
+          <div class="tags"><span class="tag">ROS2</span><span class="tag c">Nav2</span><span class="tag c">SLAM Toolbox</span><span class="tag g">YOLOv8</span><span class="tag g">PyTorch</span><span class="tag p">C++</span><span class="tag a">Flutter</span><span class="tag">Raspberry Pi</span></div>
+          <a class="link" href="https://github.com/AMAD-Robotics/AMAD" target="_blank" rel="noopener">Project page on GitHub →</a>
+        </div>
+      </div>
+      <div class="strip">
+        <figure><img src="img/amad_detect.gif" alt="Live door handle detection" loading="lazy"><figcaption>Live handle detection on the Pi</figcaption></figure>
+        <figure><img src="img/amad_door.gif" alt="Gripper engaging a door handle" loading="lazy"><figcaption>Gripper engaging the handle</figcaption></figure>
+        <figure><img src="img/amad_drive.gif" alt="Drive test" loading="lazy"><figcaption>Early drive test</figcaption></figure>
+        <figure style="background:#fff"><img src="img/amad_cad.jpg" alt="CAD render docked to a wheelchair" loading="lazy" style="object-fit:contain"><figcaption>Docked to a manual wheelchair</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="feature reveal">
+      <div class="top">
+        <div class="body">
+          <h3>Reproducing FLEX: language-guided robot preference learning</h3>
+          <div class="meta">Independent research reproduction · Nov 2026 · Python, GPT-4o, inverse reinforcement learning</div>
+          <p>A from-scratch reimplementation of <i>FLEX</i> (Lee, Dennler, Sucholutsky &amp; Bobu), where a robot learns what a user cares about from natural-language corrections and demonstrations. The official code was not yet released, so I built it from the paper, diagnosed why it fell short of the reported results, and proposed three fixes.</p>
+          <div class="kv">
+            <div><b>0.92 → 0.98</b><span>normalized reward with my demo-verified MASK check</span></div>
+            <div><b>0.84 → 0.99</b><span>on "how much" corrections (language → θ)</span></div>
+            <div><b>5 → 2</b><span>corrections needed to reach the right features</span></div>
+            <div><b>−11%</b><span>LLM calls with a feature memory</span></div>
+          </div>
+          <div class="tags"><span class="tag">Python</span><span class="tag c">MaxEnt IRL</span><span class="tag p">GPT-4o</span><span class="tag g">Human-in-the-loop learning</span></div>
+          <a class="link" href="https://github.com/zeyad4231/FLEX" target="_blank" rel="noopener">Code, 5-page report and demo videos →</a>
+        </div>
+        <div class="media" style="background:#fff"><img src="img/flex_rq2.jpg" alt="FLEX results across five corrections" loading="lazy" style="object-fit:contain;padding:18px"><span class="lbl">ROBOT LEARNING</span></div>
+      </div>
+    </article>
+
+    <div class="pub reveal"><p><b>Publication.</b> A. Eliwa, <b>Z. Rashwan</b>, M. Seyam and Y. Hassanien, "AMAD: An Autonomous Mobility Assistive Device for Wheelchair Accessibility Enhancement," <i>International Conference on Computer Theory and Applications (ICCTA)</i>, 2026. <span style="color:var(--green);font-weight:700">Accepted.</span></p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">projects</div>
+    <h2>More things I've <span>built</span></h2>
+    <p class="sub">Machine learning, computer vision, software and hardware projects. Click a card to open its code.</p>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button><button data-f="vision">Computer vision</button><button data-f="ml">Machine learning</button><button data-f="sw">Software</button><button data-f="hw">Hardware</button>
+    </div>
+    <div class="grid" id="grid">
+      <a class="pcard reveal" data-c="vision" href="https://github.com/zeyad4231/ML-Intern/tree/main/04-traffic-sign-classification" target="_blank" rel="noopener">
+        <div class="img"><img src="img/traffic.jpg" alt="Traffic sign predictions" loading="lazy"><span class="cat" style="background:#22d3ee">Computer vision</span></div>
+        <div class="pb"><h4>Traffic sign recognition</h4><div class="metric">97.6% test accuracy · 43 classes</div><p>MobileNetV2 transfer learning on the GTSRB dataset, built during my Elevvo machine-learning internship.</p><div class="tags"><span class="tag">TensorFlow</span><span class="tag c">Keras</span><span class="tag g">OpenCV</span></div></div></a>
+      <a class="pcard reveal" data-c="vision" href="https://github.com/zeyad4231/dog-vision-project" target="_blank" rel="noopener">
+        <div class="img"><img src="img/dogs.jpg" alt="Dog breed predictions" loading="lazy"><span class="cat" style="background:#22d3ee">Computer vision</span></div>
+        <div class="pb"><h4>Dog Vision: 120-breed classifier</h4><div class="metric">10,222 images · 120 breeds</div><p>End-to-end transfer learning with MobileNetV2 and a fast tf.data pipeline, from data prep to Kaggle submission.</p><div class="tags"><span class="tag">TensorFlow</span><span class="tag c">TF Hub</span><span class="tag a">Kaggle</span></div></div></a>
+      <a class="pcard reveal" data-c="ml" href="https://github.com/zeyad4231/heart-disease-classification" target="_blank" rel="noopener">
+        <div class="img"><img src="img/heart.jpg" alt="ROC curve" loading="lazy"><span class="cat" style="background:#f472b6">Machine learning</span></div>
+        <div class="pb"><h4>Heart disease classification</h4><div class="metric">ROC AUC 0.93 · 88.5% test accuracy</div><p>A tuned, cross-validated and explainable classifier on the Cleveland dataset, from EDA to feature importance.</p><div class="tags"><span class="tag p">scikit-learn</span><span class="tag">pandas</span><span class="tag c">Seaborn</span></div></div></a>
+      <a class="pcard reveal" data-c="ml" href="https://github.com/zeyad4231/bulldozer-price-prediction" target="_blank" rel="noopener">
+        <div class="img"><img src="img/bulldozer.jpg" alt="Sale date vs price" loading="lazy"><span class="cat" style="background:#f472b6">Machine learning</span></div>
+        <div class="pb"><h4>Bulldozer price prediction</h4><div class="metric">R² 0.88 · RMSLE 0.245</div><p>Time-series regression on 412,000+ real auction records with heavy missing data, using a tuned random forest.</p><div class="tags"><span class="tag p">scikit-learn</span><span class="tag">pandas</span><span class="tag a">Kaggle</span></div></div></a>
+      <a class="pcard reveal" data-c="ml" href="https://github.com/zeyad4231/ML-Intern" target="_blank" rel="noopener">
+        <div class="img emoji" style="background:linear-gradient(135deg,#7c6cff,#f472b6)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="cat" style="background:#f472b6">Machine learning</span></div>
+        <div class="pb"><h4>ML internship: four projects</h4><div class="metric">Loan approval: 97.1% acc · F1 0.96</div><p>Music-genre classification from audio (MFCCs), imbalanced loan approval with SMOTE, and score regression.</p><div class="tags"><span class="tag">librosa</span><span class="tag p">scikit-learn</span><span class="tag c">TensorFlow</span></div></div></a>
+      <a class="pcard reveal" data-c="sw" href="https://github.com/zeyad4231/fastapi" target="_blank" rel="noopener">
+        <div class="img emoji" style="background:linear-gradient(135deg,#059669,#22d3ee)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span class="cat" style="background:#34d399">Software</span></div>
+        <div class="pb"><h4>FastAPI TodoApp</h4><div class="metric">27 passing tests · JWT auth</div><p>Full-stack REST app with role-based access, SQLAlchemy, Alembic migrations and a server-rendered UI.</p><div class="tags"><span class="tag g">FastAPI</span><span class="tag">SQLAlchemy</span><span class="tag a">pytest</span></div></div></a>
+      <div class="pcard reveal" data-c="sw">
+        <div class="img emoji" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg><span class="cat" style="background:#34d399">Software</span></div>
+        <div class="pb"><h4>LLM &amp; RAG pipelines</h4><div class="metric">MRR · nDCG · LLM-as-a-judge</div><p>Retrieval-augmented generation with embeddings, Chroma, query rewriting and re-ranking, plus agentic workflows and evaluation.</p><div class="tags"><span class="tag">LangChain</span><span class="tag c">Chroma</span><span class="tag p">OpenAI / Claude / Gemini</span></div></div></div>
+      <div class="pcard reveal" data-c="hw">
+        <div class="img emoji" style="background:linear-gradient(135deg,#f59e0b,#ef4444)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M3 4l4 4M17 16l4 4M7 3 3 7M21 17l-4 4M12 9V5M12 19v-4"/></svg><span class="cat" style="background:#fbbf24">Hardware</span></div>
+        <div class="pb"><h4>ESP32 CubeSat prototype</h4><div class="metric">Solar-powered · long-range link</div><p>A solar-powered ESP32 CubeSat prototype that transmits images wirelessly over long distances.</p><div class="tags"><span class="tag a">ESP32</span><span class="tag">Embedded C</span><span class="tag c">IoT</span></div></div></div>
+      <div class="pcard reveal" data-c="hw">
+        <div class="img emoji" style="background:linear-gradient(135deg,#10b981,#84cc16)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L7 10M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7L19 13M14 6l-1.6-2.7a1.8 1.8 0 0 0-3.1 0L7.4 6.6"/><path d="m4 9 3 1 1-3M17 21l-3-2 2-3M16 3l-2 3 3 1"/></svg><span class="cat" style="background:#fbbf24">Hardware</span></div>
+        <div class="pb"><h4>Sustainable 3D printing system</h4><div class="metric">Plastic bottles → filament</div><p>Built a 3D printer and a filament-recycling machine from scratch, and programmed the MKS Tiny Bee controller.</p><div class="tags"><span class="tag a">Embedded control</span><span class="tag g">Recycling</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="experience">
+  <div class="wrap two">
+    <div class="reveal">
+      <div class="kicker">experience</div>
+      <h2>Where I've <span>worked</span></h2>
+      <div class="tl">
+        <div class="ti" ><div class="when">Aug – Sep 2025</div><h4>Computer Vision Intern</h4><div class="org">NTI, National Telecommunication Institute · remote</div><p>CNNs, object detection, segmentation and face recognition, trained on cloud GPUs.</p></div>
+        <div class="ti" ><div class="when">Jul – Aug 2025</div><h4>Machine Learning Intern</h4><div class="org">Elevvo Pathways · remote</div><p>Four end-to-end ML projects across regression, imbalanced classification, audio and vision.</p></div>
+        <div class="ti" ><div class="when">Dec 2021 – Sep 2023</div><h4>Data Acquisition Team Member</h4><div class="org">Formula Student, El Alamein</div><p>Built a node-based ROS2 communication system for vehicle data acquisition on Linux.</p></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="kicker">education</div>
+      <h2>Where I <span>studied</span></h2>
+      <div class="tl">
+        <div class="ti" ><div class="when">Sep 2021 – Jun 2026</div><h4>B.Sc. Electronics &amp; Communications Engineering</h4><div class="org">AASTMT, El Alamein · dual degree with the University of Lancashire, UK</div><p><b>GPA 3.89 / 4.0, ranked 1st of 22.</b> Relevant courses: Computer Vision and Image Analysis (A+), Embedded Systems (A+), Automatic Control Systems (A+), Digital Signal Processing (A+), Modern Control Engineering, Numerical Analysis.</p></div>
+        <div class="ti" ><div class="when">2006 – 2021</div><h4>High School Diploma</h4><div class="org">International School of Choueifat · Doha, Qatar and Cairo, Egypt</div></div>
+        <div class="ti" ><div class="when">Certificates</div><h4>Continuous learning</h4><p>Machine Learning Specialization (DeepLearning.AI &amp; Stanford) · AI Engineer Core Track: LLMs, RAG, QLoRA, Agents · Training and Parallelization of LLMs (Virginia Tech)</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="kicker">recognition</div>
+    <h2>Honours &amp; <span>awards</span></h2>
+    <p class="sub">Recognition for AMAD and for academic work.</p>
+    <div class="awards">
+      <div class="aw reveal" style="--c:#fbbf24"><div class="e">Competition</div><h4>1st Place, Presidential Award Category</h4><p>AYAIR 2026, the Presidential African Youth in AI &amp; Robotics Competition (Oct 2026), for AMAD's live demo of docked mobility and autonomous door opening.</p></div>
+      <div class="aw reveal" style="--c:#22d3ee"><div class="e">Research grant</div><h4>ITIDA Graduation Project Grant</h4><p>GP2026.R21.198 (30,000 EGP) from the Information Technology Industry Development Agency, Egypt.</p></div>
+      <div class="aw reveal" style="--c:#f472b6"><div class="e">Academic</div><h4>Top of the class &amp; A+ project</h4><p>Ranked 1st of 22; graduation project graded A+; chosen to deliver the graduation speech for the El Alamein branch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="skills">
+  <div class="wrap">
+    <div class="kicker">toolbox</div>
+    <h2>Skills &amp; <span>tools</span></h2>
+    <p class="sub">What I use to take a robot or a model from idea to working system.</p>
+    <div class="skills">
+      <div class="sk reveal"><div class="h"><h4>Robotics</h4></div><ul><li>ROS2 Humble</li><li>Nav2</li><li>SLAM Toolbox</li><li>LiDAR</li><li>RGB-D cameras</li><li>IMU</li><li>Motor control</li><li>Sensor integration</li></ul></div>
+      <div class="sk reveal"><div class="h"><h4>AI &amp; vision</h4></div><ul><li>PyTorch</li><li>TensorFlow</li><li>YOLO v8–v26</li><li>OpenCV</li><li>Roboflow</li><li>Hugging Face</li><li>scikit-learn</li></ul></div>
+      <div class="sk reveal"><div class="h"><h4>LLMs &amp; RAG</h4></div><ul><li>OpenAI / Claude / Gemini</li><li>Ollama</li><li>LangChain</li><li>Chroma</li><li>Tool calling</li><li>Pydantic</li><li>RAG evaluation</li><li>Gradio</li></ul></div>
+      <div class="sk reveal"><div class="h"><h4>Embedded &amp; code</h4></div><ul><li>Python</li><li>C++</li><li>Dart / Flutter</li><li>Raspberry Pi</li><li>Arduino</li><li>ESP32</li><li>UART / I2C</li><li>Linux</li><li>Git</li><li>Docker</li><li>MATLAB</li><li>SolidWorks</li><li>LaTeX</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="documents">
+  <div class="wrap">
+    <div class="kicker">documents</div>
+    <h2>Download my <span>documents</span></h2>
+    <p class="sub">Everything an admissions committee or supervisor might ask for, in one place.</p>
+    <div class="docs">
+      <a class="doc reveal" href="files/Ziad_Rashwan_CV.pdf" target="_blank" rel="noopener"><span><b>Curriculum vitae</b><small>PDF · 2 pages</small></span><span class="dl">↓</span></a>
+      <a class="doc reveal" href="files/Ziad_Rashwan_Transcript.pdf" target="_blank" rel="noopener"><span><b>Official transcript</b><small>AASTMT · GPA 3.89 / 4.0</small></span><span class="dl">↓</span></a>
+      <a class="doc reveal" href="files/Ziad_Rashwan_IELTS.pdf" target="_blank" rel="noopener"><span><b>IELTS Academic</b><small>Overall 8.5 · Nov 2026</small></span><span class="dl">↓</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kicker">get in touch</div>
+    <h2>Looking for a <span>motivated student</span>?</h2>
+    <p class="sub" style="margin:0 auto">I'm applying for funded MASc and PhD positions starting in Fall 2027 in assistive robotics, robot perception and autonomous navigation. I'd be glad to hear from you.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:zeyadhelmi5@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>zeyadhelmi5@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/zeyad-rashwan-067022293" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/zeyad4231" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Ziad Rashwan · Cairo, Egypt</footer>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('#grid .pcard').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f));
+});
+</script>
+</body>
+</html>
